@@ -199,7 +199,7 @@ const Landing = () => {
           <div className="footer-section">
             <div className="logo"><div className="logo-icon">🏠</div><span className="logo-text">Hyperlocal Jobs</span></div>
             <p>Connecting skilled workers with customers for a better tomorrow.</p>
-            <p style={{marginTop:'1rem', color:'#9ca3af', fontSize:'0.9rem'}}>Built by Ashwini Lokhande</p>
+            <p style={{marginTop:'1rem', color:'#9ca3af', fontSize:'0.9rem'}}>Built by Platform Team</p>
           </div>
           <div className="footer-section">
             <h4>Quick Links</h4>
@@ -217,13 +217,13 @@ const Landing = () => {
           </div>
           <div className="footer-section">
             <h4>Contact</h4>
-            <p>📞 8767823948</p>
-            <p>📧 contact@ansoftio.com</p>
-            <p>🌐 ansoftio.com</p>
+            <p>📞 1800-123-4567</p>
+            <p>📧 support@example.com</p>
+            <p>🌐 example.com</p>
           </div>
         </div>
         <div className="footer-bottom">
-          <p>&copy; 2026 Hyperlocal Jobs. All rights reserved. | Built by Ashwini Lokhande &nbsp;|&nbsp; 📞 8767823948 &nbsp;|&nbsp; 📧 contact@ansoftio.com &nbsp;|&nbsp; 🌐 ansoftio.com</p>
+          <p>&copy; 2026 Hyperlocal Jobs. All rights reserved. | Built by Platform Team &nbsp;|&nbsp; 📞 1800-123-4567 &nbsp;|&nbsp; 📧 support@example.com &nbsp;|&nbsp; 🌐 example.com</p>
           <button onClick={() => navigate('/project-info')} style={{ marginTop:'0.75rem', background:'rgba(255,255,255,0.12)', border:'1px solid rgba(255,255,255,0.3)', color:'white', padding:'0.5rem 1.5rem', borderRadius:8, cursor:'pointer', fontWeight:700, fontSize:'0.85rem' }}>
             📋 View Full Project Info & Demo Credentials
           </button>

@@ -170,13 +170,13 @@ const FeaturePage = () => {
           </div>
           <div className="footer-section">
             <h4>Contact</h4>
-            <p>📞 8767823948</p>
-            <p>📧 contact@ansoftio.com</p>
-            <p>🌐 ansoftio.com</p>
+            <p>📞 1800-123-4567</p>
+            <p>📧 support@example.com</p>
+            <p>🌐 example.com</p>
           </div>
         </div>
         <div className="footer-bottom">
-          <p>&copy; 2026 Hyperlocal Jobs. All rights reserved. | Built by Ashwini Lokhande</p>
+          <p>&copy; 2026 Hyperlocal Jobs. All rights reserved. | Built by Platform Team</p>
         </div>
       </footer>
     </div>

@@ -307,7 +307,7 @@ const SharedFooter = () => (
       <div className="footer-section">
         <div className="logo"><div className="logo-icon">🏠</div><span className="logo-text">Hyperlocal Jobs</span></div>
         <p>Connecting skilled workers with customers for a better tomorrow.</p>
-        <p style={{marginTop:'0.75rem', color:'#9ca3af', fontSize:'0.85rem'}}>Built by Ashwini Lokhande</p>
+        <p style={{marginTop:'0.75rem', color:'#9ca3af', fontSize:'0.85rem'}}>Built by Platform Team</p>
       </div>
       <div className="footer-section">
         <h4>Quick Links</h4>
@@ -321,11 +321,11 @@ const SharedFooter = () => (
       </div>
       <div className="footer-section">
         <h4>Contact</h4>
-        <p>📞 8767823948</p><p>📧 contact@ansoftio.com</p><p>🌐 ansoftio.com</p>
+        <p>📞 1800-123-4567</p><p>📧 support@example.com</p><p>🌐 example.com</p>
       </div>
     </div>
     <div className="footer-bottom">
-      <p>&copy; 2026 Hyperlocal Jobs. All rights reserved. | Built by Ashwini Lokhande | 📞 8767823948 | 📧 contact@ansoftio.com | 🌐 ansoftio.com</p>
+      <p>&copy; 2026 Hyperlocal Jobs. All rights reserved. | Built by Platform Team | 📞 1800-123-4567 | 📧 support@example.com | 🌐 example.com</p>
     </div>
   </footer>
 );

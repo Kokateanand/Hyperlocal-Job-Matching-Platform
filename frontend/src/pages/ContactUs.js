@@ -42,9 +42,9 @@ const ContactUs = () => {
           <div>
             <h2 style={{fontSize:'1.75rem', fontWeight:'700', color:'#1f2937', marginBottom:'2rem'}}>Get In Touch</h2>
             {[
-              {icon:'📞', title:'Phone', info:'8767823948', sub:'Mon–Sat, 9am–6pm'},
-              {icon:'📧', title:'Email', info:'contact@ansoftio.com', sub:'We reply within 24 hours'},
-              {icon:'🌐', title:'Website', info:'ansoftio.com', sub:'Visit our main site'},
+              {icon:'📞', title:'Phone', info:'1800-123-4567', sub:'Mon–Sat, 9am–6pm'},
+              {icon:'📧', title:'Email', info:'support@example.com', sub:'We reply within 24 hours'},
+              {icon:'🌐', title:'Website', info:'example.com', sub:'Visit our main site'},
               {icon:'📍', title:'Location', info:'India', sub:'Serving hyperlocal communities'},
             ].map((c, i) => (
               <div key={i} style={{display:'flex', gap:'1.5rem', marginBottom:'2rem', padding:'1.5rem', background:'#f9fafb', borderRadius:'12px'}}>
@@ -58,8 +58,8 @@ const ContactUs = () => {
             ))}
 
             <div style={{padding:'1.5rem', background:'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', borderRadius:'12px', color:'white', marginTop:'1rem'}}>
-              <h4 style={{marginBottom:'0.5rem'}}>Built by Ashwini Lokhande</h4>
-              <p style={{opacity:'0.9', fontSize:'0.95rem'}}>📞 8767823948 | 📧 contact@ansoftio.com | 🌐 ansoftio.com</p>
+              <h4 style={{marginBottom:'0.5rem'}}>Built by Platform Team</h4>
+              <p style={{opacity:'0.9', fontSize:'0.95rem'}}>📞 1800-123-4567 | 📧 support@example.com | 🌐 example.com</p>
             </div>
           </div>
 
@@ -129,13 +129,13 @@ const ContactUs = () => {
           </div>
           <div className="footer-section">
             <h4>Contact</h4>
-            <p>📞 8767823948</p>
-            <p>📧 contact@ansoftio.com</p>
-            <p>🌐 ansoftio.com</p>
+            <p>📞 1800-123-4567</p>
+            <p>📧 support@example.com</p>
+            <p>🌐 example.com</p>
           </div>
         </div>
         <div className="footer-bottom">
-          <p>&copy; 2026 Hyperlocal Jobs. All rights reserved. | Built by Ashwini Lokhande</p>
+          <p>&copy; 2026 Hyperlocal Jobs. All rights reserved. | Built by Platform Team</p>
         </div>
       </footer>
     </div>

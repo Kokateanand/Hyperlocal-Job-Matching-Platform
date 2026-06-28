@@ -16,7 +16,7 @@ import api from '../utils/api';
 
 /* ── Constants ─────────────────────────────────────────────────────────── */
 
-const UPI_ID   = '8767823948@ybl';
+const UPI_ID   = 'upi@example';
 
 const UPI_NAME = 'Hyperlocal Jobs';
 

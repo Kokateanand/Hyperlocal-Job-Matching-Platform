@@ -313,15 +313,13 @@ To verify the platform end-to-end:
 5. Search for the verified worker, book their services, and verify the checkout flow.
 6. Check the worker dashboard to accept the booking, and exchange a few messages in the in-app chat to confirm real-time synchronization.
 
----
-
-## 📄 License & Legal Notice
+## 📄 Proprietary License & Usage Terms
 
 ⚠️ **PROPRIETARY AND LICENSED WORK — UNAUTHORIZED USE IS STRICTLY PROHIBITED**
 
-This software and its entire codebase are strictly proprietary and protected under international copyright and intellectual property laws. All rights are reserved by the author.
+This software and its entire codebase are strictly proprietary and protected under international copyright and intellectual property protections. All rights are reserved by the repository owner.
 
 * **No Copying or Distribution**: You are strictly prohibited from copying, distributing, modifying, publishing, or using this codebase (in whole or in part) for any commercial, non-commercial, or educational application without explicit written consent.
-* **Legal Action**: Any unauthorized deployment, reproduction, distribution, or commercialization of this project will result in immediate legal action and prosecution.
+* **Unauthorized Use Policy**: DO NOT USE THIS PROJECT. Any unauthorized deployment, reproduction, distribution, or commercialization of this project will result in immediate prosecution, court action, and civil liability.
 * **Inquiries**: For permissions or inquiries, please contact the repository owner directly.
 

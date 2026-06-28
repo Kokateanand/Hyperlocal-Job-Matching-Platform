@@ -60,7 +60,7 @@ const INTENTS = [
   },
   {
     patterns: ['dispute','complaint','problem','issue','bad service','refund'],
-    reply: () => '⚠️ **Raising a Dispute**\n\nIf you\'re unhappy with a completed job:\n1. Go to **Bookings**\n2. Find the booking → click **Dispute**\n3. Select a reason and describe the issue\n4. Our admin team reviews within 24 hours\n\nRefunds are processed based on admin decision. You can also contact us at contact@ansoftio.com'
+    reply: () => '⚠️ **Raising a Dispute**\n\nIf you\'re unhappy with a completed job:\n1. Go to **Bookings**\n2. Find the booking → click **Dispute**\n3. Select a reason and describe the issue\n4. Our admin team reviews within 24 hours\n\nRefunds are processed based on admin decision. You can also contact us at support@example.com'
   },
   {
     patterns: ['emergency','urgent','asap','immediately','now'],
@@ -72,7 +72,7 @@ const INTENTS = [
   },
   {
     patterns: ['verify','verification','approved','pending','rejected','admin'],
-    reply: () => '✅ **Worker Verification**\n\nAll workers go through admin verification:\n1. Register as a Worker\n2. Fill in your skills, experience, and rate\n3. Admin reviews your profile\n4. You get notified when approved\n\n⏱ Usually takes within 24 hours.\n\nIf rejected, contact admin at contact@ansoftio.com'
+    reply: () => '✅ **Worker Verification**\n\nAll workers go through admin verification:\n1. Register as a Worker\n2. Fill in your skills, experience, and rate\n3. Admin reviews your profile\n4. You get notified when approved\n\n⏱ Usually takes within 24 hours.\n\nIf rejected, contact admin at support@example.com'
   },
   {
     patterns: ['price','cost','rate','charge','fee','expensive','cheap'],
@@ -92,7 +92,7 @@ const INTENTS = [
   },
   {
     patterns: ['contact','support','help','email','phone','reach'],
-    reply: () => '📞 **Contact & Support**\n\n• 📧 Email: contact@ansoftio.com\n• 📞 Phone: 8767823948\n• 🌐 Website: ansoftio.com\n\nFor booking issues, use the **Dispute** feature.\nFor general queries, use the **Contact Us** page.\n\nBuilt by Ashwini Lokhande 💙'
+    reply: () => '📞 **Contact & Support**\n\n• 📧 Email: support@example.com\n• 📞 Phone: 1800-123-4567\n• 🌐 Website: example.com\n\nFor booking issues, use the **Dispute** feature.\nFor general queries, use the **Contact Us** page.\n\nBuilt by Platform Team 💙'
   },
 ];
 
@@ -103,7 +103,7 @@ const getReply = (input) => {
   }
   // Fuzzy fallback
   if (lower.length < 3) return 'Please type a question and I\'ll do my best to help! 😊';
-  return `I'm not sure about "${input}". Try asking about:\n\n• A specific service (electrician, plumber, etc.)\n• How to book a worker\n• Payment options\n• Disputes or reviews\n\nOr contact us at contact@ansoftio.com 📧`;
+  return `I'm not sure about "${input}". Try asking about:\n\n• A specific service (electrician, plumber, etc.)\n• How to book a worker\n• Payment options\n• Disputes or reviews\n\nOr contact us at support@example.com 📧`;
 };
 
 const QUICK_REPLIES = ['How to book?', 'Payment options', 'Emergency booking', 'Trust score', 'Contact support'];

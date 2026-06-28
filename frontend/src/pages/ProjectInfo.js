@@ -731,7 +731,7 @@ export default function ProjectInfo() {
         <p style={{ margin:'0 0 0.3rem', fontWeight:800, color:'#1f2937', fontSize:'0.9rem' }}>Hyperlocal Jobs Platform</p>
         <p style={{ margin:'0 0 0.3rem' }}>Built with React 18 + Node.js + MongoDB + OpenStreetMap + Razorpay</p>
         <p style={{ margin:'0 0 0.3rem' }}>Backend: <code style={{color:'#4f46e5'}}>localhost:5000</code> &nbsp;|&nbsp; Frontend: <code style={{color:'#4f46e5'}}>localhost:3001</code> &nbsp;|&nbsp; DB: <code style={{color:'#4f46e5'}}>localhost:27017/hyperlocal-jobs</code></p>
-        <p style={{ margin:'0.5rem 0 0' }}>Built by <strong>Ashwini Lokhande</strong> &nbsp;|&nbsp; 📞 8767823948 &nbsp;|&nbsp; 📧 contact@ansoftio.com &nbsp;|&nbsp; 🌐 ansoftio.com</p>
+        <p style={{ margin:'0.5rem 0 0' }}>Built by <strong>Platform Team</strong> &nbsp;|&nbsp; 📞 1800-123-4567 &nbsp;|&nbsp; 📧 support@example.com &nbsp;|&nbsp; 🌐 example.com</p>
       </div>
     </div>
   );
